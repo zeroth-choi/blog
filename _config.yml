@@ -3,7 +3,7 @@
 #
 
 # Name of your site (displayed in the header)
-name: Hong, Gikdong
+name: Choi, Zeroth
 
 # Short bio or description (displayed in the header)
 description: Web Developer
@@ -18,10 +18,10 @@ avatar: https://raw.githubusercontent.com/barryclark/jekyll-now/master/images/je
 # Includes an icon in the footer for each username you enter
 footer-links:
   dribbble:
-  email: devA@gmail.com
+  email: zeroth.ch@gmail.com
   facebook:
   flickr:
-  github: devA.github.io/resume/
+  github: zeroth-choi.github.io/resume/
   instagram:
   linkedin:
   pinterest:
